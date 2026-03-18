@@ -1,0 +1,42 @@
+img{
+    height:100%;
+    width:100%;
+}
+.container{
+    height: 400px;
+    display: flex;
+    margin-bottom: 5px;
+    gap: 5px;
+}
+.container div{
+    flex: 1;
+}
+.second-line{
+    height: 49.5%;
+}
+.grid{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+}
+
+@media screen and (max-width: 576px) {
+    .container{
+        flex-direction: column;
+        height: auto;
+    }
+    .grid{
+        grid-template-columns: repeat(1, 1fr);
+        gap: 5px;
+    }
+}
+
+@media screen and (min-width: 577px) and (max-width: 992px) {
+    .container{
+        flex-direction: column;
+        height: auto;
+    }
+    .grid{
+        margin-bottom: 5px;
+    }
+}
